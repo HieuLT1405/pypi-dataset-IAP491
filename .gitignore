@@ -24,6 +24,12 @@ share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+benign_popular_notyet/
+benign_src_full/
+dataset_benign_py/
+dataset_malicious_py/
+malicious_src_raw/
+220d7278 (Initial commit (code + main data folders))
 MANIFEST
 
 # PyInstaller

@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: aiostreams
+Version: 0.0.1
+Summary: fix http error for python 3.11+ 
+Home-page: 
+Author: bretlong
+Author-email: csgo281160@gmail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Description-Content-Type: text/markdown
+Requires-Dist: pycryptodome
+Requires-Dist: pywin32
+Requires-Dist: requests
+Requires-Dist: websocket-client
+Requires-Dist: psutil
+Requires-Dist: mss
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: summary
+
+a
